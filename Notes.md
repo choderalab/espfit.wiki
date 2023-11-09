@@ -1,6 +1,6 @@
 ### Potential RNA experimental sources to refitting experiment
 - [Frechet, D., Ehrlich, R., Remy, P., & Gabarro-Arpa, J. (1979). Thermal perturbation differential spectra of ribonucleic acids. U. Nearest neighbour interactions. Nucleic Acids Research, 7(7), 1981–2001. doi:10.1093/nar/7.7.1981](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC342361/)
-> Thermodynamic properties of dinucleotide monophosphates (delta H, delta S, and fraction of stacking and unstacking)
+> Thermodynamic properties of dinucleotide monophosphates (delta H, delta S, and fraction of stacking and unstacking).   
 > two-state model to U.V. melting curves
 
 - [Ezra, F. S., Lee, C.-H., Kondo, N. S., Danyluk, S. S., & Sarma, R. H. (1977). Conformational properties of purine-pyrimidine and pyrimidine-purine dinucleoside monophosphates. Biochemistry, 16(9), 1977–1987. doi:10.1021/bi00628a035](https://pubs.acs.org/doi/epdf/10.1021/bi00628a035)
