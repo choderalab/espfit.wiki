@@ -1,4 +1,4 @@
-### Potential RNA experimental sources to refitting experiment
+### Potential RNA experimental sources to refit espaloma
 - [Frechet, D., Ehrlich, R., Remy, P., & Gabarro-Arpa, J. (1979). Thermal perturbation differential spectra of ribonucleic acids. U. Nearest neighbour interactions. Nucleic Acids Research, 7(7), 1981–2001. doi:10.1093/nar/7.7.1981](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC342361/)
 > Thermodynamic properties of dinucleotide monophosphates (delta H, delta S, and fraction of stacking and unstacking).   
 > Two-state model to U.V. melting curves. 
