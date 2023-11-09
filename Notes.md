@@ -11,6 +11,15 @@
 > Chemical shift, coupling constants, and popultaion distribution of conformers (stacked ratio, C3'-endo, etc.).   
 > Ribose coupling constants via NMR. 
 
+### Learning from experiments
+
+- [Li, D., Brüschweiler, R., Iterative Optimization of Molecular Mechanics Force Fields from NMR Data of Full-Length Proteins, 2011, JCTC](https://pubs.acs.org/doi/10.1021/ct200094b)
+- [Cesari, A., Gil-Ley, A., Bussi, G., Combining Simulations and Solution Experiments as a Paradigm for RNA Force Field Refinement, JCTC, 2016](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.6b00944)
+- [Cesari, A., Bottaro, A., Lindorff-Larsen, K., Banáš, P., Šponer, J., Bussi, G., Fitting Corrections to an RNA Force Field Using Experimental Data, JCTC, 2019](https://pubs.acs.org/doi/10.1021/acs.jctc.9b00206)
+- [Köfinger, J., Hummer, G., Empirical optimization of molecular simulation force fields by Bayesian inference, Eur. Phys. J. B, 2021](https://link.springer.com/article/10.1140/epjb/s10051-021-00234-4)
+- [Fröhlking, T., Mlýnský, V., Janeček, M., Kührová, P., Krepl, M., Banáš, P., Šponer, J., Bussi, G., Automatic Learning of Hydrogen-Bond Fixes in the AMBER RNA Force Field, 2022, JCTC](https://pubs.acs.org/doi/10.1021/acs.jctc.2c00200)
+
+
 ### Dynamical behaviors of RNA systems reported by previous literatures
 - [Zhao, J., Kennedy, S. D., Berger, K. D., & Turner, D. H. (2020). Nuclear Magnetic Resonance of Single Stranded RNAs and DNAs of CAAU and UCAAUC as Benchmarks for Molecular Dynamics Simulations. Journal of Chemical Theory and Computation. doi:10.1021/acs.jctc.9b00912](https://pubs.acs.org/doi/10.1021/acs.jctc.9b00912)
 > Intercalated tetramer systems inconsistent with NMR spectra for r(CAAU), r(AAAA), and r(GACC)
