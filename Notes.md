@@ -11,6 +11,9 @@
 > Chemical shift, coupling constants, and popultaion distribution of conformers (stacked ratio, C3'-endo, etc.).   
 > Ribose coupling constants via NMR. 
 
+- [Yildirim, I. Stern, H. A., Kennedy, S. D., Tubbs, J. D. & Turner, D. H. (2010). Reparameterization of RNA χ Torsion Parameters for the AMBER Force Field and Comparison to NMR Spectra for Cytidine and Uridine. JCTC, 6(5), 1520-1531. doi:10.1021/ct900604a](https://pubs.acs.org/doi/10.1021/ct900604a)
+> J-couplings, C2'- and C3'-endo, anti/syn population of nucleosides.
+
 ### Learning from experiments
 
 - [Li, D., Brüschweiler, R., Iterative Optimization of Molecular Mechanics Force Fields from NMR Data of Full-Length Proteins, 2011, JCTC](https://pubs.acs.org/doi/10.1021/ct200094b)
